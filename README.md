@@ -1,5 +1,4 @@
-# MyFontPanel
-# PS 字体快捷面板 (PS Font Quick Panel)
+# PS字体修改快捷面板 (PS Font Quick Panel)
 
 一个基于 CEP 的 Photoshop 字体管理面板，让你告别繁琐的寻找，实现一键切换字体、分组管理、精准预览。
 
